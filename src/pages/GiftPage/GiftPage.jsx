@@ -96,7 +96,7 @@ export default function GiftPage() {
           </button>{' '}
           by{' '}
           <a
-            href="https://akashsampath.dev"
+            href="https://akashonbeats.github.io/Personal-Website/"
             target="_blank"
             rel="noopener noreferrer"
             className="gift-page__footer-author"
